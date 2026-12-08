@@ -13,7 +13,9 @@ export default function Hero() {
           <p className="hero-summary">{profile.summary}</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
-            <a className="button button-secondary"href="/Myportfolio/resume.pdf"download="Naveen-Kumar-Resume.pdf"><Download size={17} /> Download resume</a>
+            <a className="your-existing-button-class" href="/Myportfolio/resume.pdf" download="Naveen-Kumar-Resume.pdf">
+              <Download size={17} /> Download resume
+            </a>
           </div>
           <div className="hero-meta">
             <span><b>05</b> Years experience</span>

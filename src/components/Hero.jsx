@@ -24,7 +24,7 @@ export default function Hero() {
         <div className="hero-visual">
           <div className="orbit orbit-one" /><div className="orbit orbit-two" />
           <div className="profile-card">
-            <div className="profile-monogram">NK</div>
+            <img className="profile-photo" src={`${import.meta.env.BASE_URL}profile.webp`} alt="Naveen Kumar - Power Platform Developer" />
             <div className="profile-card-bottom">
               <span>POWER PLATFORM DEVELOPER</span>
               <Sparkles size={18} />
